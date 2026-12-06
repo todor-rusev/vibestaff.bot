@@ -85,6 +85,7 @@ main>section {max-width:var(--site-width);margin:0 auto;padding:54px 28px;scroll
 .hero h1 {line-height:.98}
 .hero .lede{margin:23px 0 27px}
 .hero .lede strong{font-weight:900;color:var(--ink)}
+.key-point{display:inline-block;max-width:100%;background:var(--tint);color:var(--ink);font-weight:900;border-radius:5px;padding:.04em .2em;line-height:1.35}
 .cta{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .vendors{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .vendors .tape{padding:6px 9px;color:var(--ink-2);font-size:12px;transform:rotate(-1deg)}
